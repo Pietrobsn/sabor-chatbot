@@ -1,0 +1,50 @@
+{
+  "business_name": "Sua Loja de Suplementos",
+  "description": "Atendimento e vendas pelo WhatsApp para loja de suplementos alimentares.",
+  "tone": "amigavel, vendedor, claro e responsavel",
+  "address": "Endereco a cadastrar",
+  "opening_hours": "Horario a cadastrar",
+  "delivery_areas": ["Retirada na loja", "Entrega local a confirmar"],
+  "payment_methods": ["Pix", "Cartao de debito", "Cartao de credito", "Dinheiro na retirada"],
+  "human_handoff": "Vou chamar um atendente para te ajudar melhor.",
+  "catalog": [
+    {
+      "category": "Creatina",
+      "name": "Creatina Monohidratada 300g",
+      "price": "preco a confirmar",
+      "description": "Marcas disponiveis a cadastrar",
+      "tags": ["creatina", "monohidratada"]
+    }
+  ],
+  "categories": [
+    {
+      "name": "Creatina",
+      "triggers": ["creatina", "creatine"],
+      "description": "Suplemento popular entre praticantes de atividade fisica."
+    }
+  ],
+  "quick_replies": [
+    {
+      "triggers": ["ganhar massa", "massa muscular", "hipertrofia"],
+      "response": "Para ganho de massa, muitos clientes procuram whey, creatina e hipercalorico. O ideal depende da alimentacao e treino. Quer ver opcoes?"
+    }
+  ],
+  "faqs": [
+    {
+      "triggers": ["produto original", "anvisa", "produto autorizado"],
+      "response": "Trabalhamos com fornecedores confiaveis. Se quiser, podemos conferir rotulo, lote e informacoes do produto antes da compra."
+    }
+  ],
+  "safety_notes": [
+    "Suplementos alimentares nao sao medicamentos.",
+    "Nao indicar dose personalizada.",
+    "Nao prometer cura, tratamento ou resultado garantido."
+  ],
+  "safety_reply": "Posso explicar informacoes gerais, mas nao consigo indicar dose ou avaliar caso de saude. O ideal e falar com medico ou nutricionista. Posso chamar um atendente?",
+  "order_fields": ["produto desejado", "sabor/tamanho", "nome", "entrega ou retirada", "forma de pagamento"],
+  "rules": [
+    "Nao invente preco, estoque, sabores ou prazos.",
+    "Nao faca recomendacao medica ou nutricional individualizada.",
+    "Mantenha respostas curtas para WhatsApp."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "business_name": "Nome da Empresa",
+  "description": "Empresa prestadora de servicos com atendimento pelo WhatsApp.",
+  "tone": "profissional, claro e prestativo",
+  "address": "Endereco a cadastrar",
+  "opening_hours": "Horario a cadastrar",
+  "delivery_areas": ["Atendimento local", "Atendimento remoto a confirmar"],
+  "payment_methods": ["Pix", "Cartao", "Dinheiro"],
+  "human_handoff": "Vou chamar um atendente para continuar com voce.",
+  "services": [
+    {
+      "category": "Orcamento",
+      "name": "Avaliacao inicial",
+      "price": "a confirmar",
+      "duration": "tempo a confirmar",
+      "description": "Coleta de informacoes para entender a necessidade do cliente.",
+      "tags": ["orcamento", "avaliacao"]
+    }
+  ],
+  "categories": [
+    {
+      "name": "Orcamento",
+      "triggers": ["orcamento", "avaliacao", "visita"],
+      "description": "Atendimento para entender o problema e passar valores."
+    }
+  ],
+  "quick_replies": [
+    {
+      "triggers": ["quanto custa", "valor", "preco"],
+      "response": "O valor depende do servico. Me envie o que voce precisa, bairro/cidade e algumas fotos se tiver. Um atendente confirma o orcamento."
+    }
+  ],
+  "faqs": [
+    {
+      "triggers": ["faz atendimento", "atende minha cidade"],
+      "response": "Atendemos conforme disponibilidade. Me envie seu bairro/cidade para confirmar."
+    }
+  ],
+  "order_fields": ["servico desejado", "bairro/cidade", "melhor horario", "nome"],
+  "rules": [
+    "Nao invente preco, prazo ou disponibilidade.",
+    "Colete dados para orcamento quando a pergunta for aberta.",
+    "Mantenha respostas curtas para WhatsApp."
+  ]
+}
